@@ -66,8 +66,7 @@ Includes AI receipt scanning, dashboards, and automated email alerts using Innge
 
 ## 📫 Connect With Me
 
-- 📧 Email: your-email@example.com  
-- 💼 LinkedIn: (add your link)  
+- 📧 Email: namanchaturvedi58@gmail.com   
 - 💻 GitHub: https://github.com/NamanChaturvedii  
 
 ---
